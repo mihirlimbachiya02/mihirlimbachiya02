@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Burgundy Contribution Grid Illustration">
+  <defs>
+    <linearGradient id="hmCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#190B12" />
+      <stop offset="100%" stop-color="#451126" stop-opacity="0.65" />
+    </linearGradient>
+    <animate id="hmPulse" attributeName="opacity" values="0.75;1;0.75" dur="4s" repeatCount="indefinite" />
+  </defs>
+
+  <rect width="1200" height="220" rx="14" fill="#10070C" />
+  <rect x="16" y="16" width="1168" height="188" rx="12" fill="url(#hmCard)" stroke="#C77B9B" stroke-opacity="0.28" />
+
+  <text x="40" y="48" fill="#E5B5C7" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2">ACTIVITY GRID · ILLUSTRATION</text>
+  <text x="40" y="76" fill="#F8F0F3" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Consistent building across databases, web apps &amp; repositories</text>
+
+  
+  <g transform="translate(40, 98)">
+    <rect x="0" y="0" width="1120" height="82" rx="8" fill="#10070C" fill-opacity="0.7" />
+    
+    <rect x="14" y="14" width="14" height="14" rx="3" fill="#451126" />
+    <rect x="34" y="14" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="54" y="14" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="74" y="14" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="94" y="14" width="14" height="14" rx="3" fill="#E5B5C7" />
+    <rect x="114" y="14" width="14" height="14" rx="3" fill="#451126" />
+    <rect x="134" y="14" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="154" y="14" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="174" y="14" width="14" height="14" rx="3" fill="#E5B5C7" />
+    <rect x="194" y="14" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="214" y="14" width="14" height="14" rx="3" fill="#451126" />
+    <rect x="234" y="14" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="254" y="14" width="14" height="14" rx="3" fill="#E5B5C7" />
+    <rect x="274" y="14" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="294" y="14" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="314" y="14" width="14" height="14" rx="3" fill="#451126" />
+
+    
+    <rect x="14" y="34" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="34" y="34" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="54" y="34" width="14" height="14" rx="3" fill="#E5B5C7" />
+    <rect x="74" y="34" width="14" height="14" rx="3" fill="#451126" />
+    <rect x="94" y="34" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="114" y="34" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="134" y="34" width="14" height="14" rx="3" fill="#E5B5C7" />
+    <rect x="154" y="34" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="174" y="34" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="194" y="34" width="14" height="14" rx="3" fill="#E5B5C7" />
+    <rect x="214" y="34" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="234" y="34" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="254" y="34" width="14" height="14" rx="3" fill="#451126" />
+    <rect x="274" y="34" width="14" height="14" rx="3" fill="#E5B5C7" />
+    <rect x="294" y="34" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="314" y="34" width="14" height="14" rx="3" fill="#C77B9B" />
+
+    
+    <rect x="14" y="54" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="34" y="54" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="54" y="54" width="14" height="14" rx="3" fill="#451126" />
+    <rect x="74" y="54" width="14" height="14" rx="3" fill="#E5B5C7" />
+    <rect x="94" y="54" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="114" y="54" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="134" y="54" width="14" height="14" rx="3" fill="#451126" />
+    <rect x="154" y="54" width="14" height="14" rx="3" fill="#E5B5C7" />
+    <rect x="174" y="54" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="194" y="54" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="214" y="54" width="14" height="14" rx="3" fill="#E5B5C7" />
+    <rect x="234" y="54" width="14" height="14" rx="3" fill="#701A3D" />
+    <rect x="254" y="54" width="14" height="14" rx="3" fill="#C77B9B" />
+    <rect x="274" y="54" width="14" height="14" rx="3" fill="#451126" />
+    <rect x="294" y="54" width="14" height="14" rx="3" fill="#E5B5C7" />
+    <rect x="314" y="54" width="14" height="14" rx="3" fill="#701A3D" />
+
+    <text x="364" y="46" fill="#C77B9B" font-family="ui-monospace, monospace" font-size="12">
+      BURGUNDY PALETTE · #10070C · #190B12 · #451126 · #701A3D · #C77B9B · #E5B5C7 · #F8F0F3
+    </text>
+  </g>
+</svg>
