@@ -2,67 +2,39 @@
 
 <img src="assets/mihir-hero.svg" alt="Mihir Limbachiya - Full-Stack Developer, Databases, Data Analysis" width="100%"/>
 
-</div>
-
 <img src="assets/mihir-skills.svg" alt="Skills: React, Node.js, Express, MongoDB, MySQL, Python and more" width="100%"/>
 
-## About me
+</div>
 
-Hi, I'm **Mihir Limbachiya**, a developer who builds full-stack web apps end to end, and I'm growing in **database management** (relational and NoSQL) and **data analysis**.
+<img src="assets/h-about.svg" alt="About" width="100%"/>
 
-<img src="assets/mihir-divider.svg" alt="" width="100%"/>
+<img src="assets/about-terminal.svg" alt="Mihir Limbachiya - full-stack developer who builds web apps end to end, manages SQL and NoSQL databases and turns data into insight" width="100%"/>
 
-## Selected projects
+<img src="assets/h-focus.svg" alt="What I do" width="100%"/>
 
-### [eBook Creator](https://github.com/mihirlimbachiya02/eBookCreator)  ·  [Live demo](https://ebook-creator-six.vercel.app)
+<img src="assets/focus-cards.svg" alt="Full-stack development, databases, data analysis" width="100%"/>
 
-AI-powered book generation and multi-channel book management suite.
+<img src="assets/h-projects.svg" alt="Projects" width="100%"/>
 
-- Built an AI authoring platform using the Gemini API to generate structured book content, with a custom real-time text editor.
-- Designed an ingestion engine for local uploads, direct URLs and Google Drive imports, merging 3 input paths into one workflow.
-- Developed a PDF.js reading suite with responsive zoom, page navigation and large-document rendering.
-- Managed session and state with React Context and persistent browser storage.
+<p align="center">
+<a href="https://ebook-creator-six.vercel.app"><img src="assets/project-p1.svg" alt="eBook Creator - AI-powered book generation and management suite" width="32%"/></a>
+<a href="https://github.com/mihirlimbachiya02?tab=repositories"><img src="assets/project-p2.svg" alt="Musico - smart cross-platform music recommendation engine" width="32%"/></a>
+<a href="https://github.com/mihirlimbachiya02?tab=repositories"><img src="assets/project-p3.svg" alt="Portfolio - my personal portfolio website" width="32%"/></a>
+</p>
 
-**Stack:** React, Tailwind CSS, Node.js, Express, MongoDB, Gemini API, PDF.js, Google Drive API, Cloudinary, JWT
+<p align="center">
+<b>eBook Creator</b> &nbsp;·&nbsp; <a href="https://ebook-creator-six.vercel.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/mihirlimbachiya02/eBookCreator">Source code</a>
+</p>
 
-### Musico  ·  [Repo](https://github.com/mihirlimbachiya02/musico-recommendation-engine.git)  ·  [Live demo](https://musico-h2bm.onrender.com/)
+<img src="assets/h-stack.svg" alt="Tech stack" width="100%"/>
 
-A smart cross-platform music recommendation engine.
+<img src="assets/stack-panel.svg" alt="Tech stack: Python, JavaScript, C++, HTML, CSS; React.js, Vite, Tailwind CSS; Node.js, Express.js, REST APIs; MongoDB, MySQL; Git, GitHub, Vercel, Render, Cloudinary; OOP, Operating Systems, DBMS, Data Structures and Algorithms" width="100%"/>
 
-- Search and in-app playback using YouTube metadata, with ad-free, login-free video.
-- Artist-based recommendations and auto-generated links to Apple Music and YouTube Music.
-- Responsive dark-mode interface with embedded audio previews.
+<img src="assets/h-certs.svg" alt="Certifications" width="100%"/>
 
-**Stack:** Python, Streamlit, YouTube API, REST APIs, CSS
+<img src="assets/certs-timeline.svg" alt="Certifications: Computer Networks and Internet Protocol (Apr 2025); Modern Databases: Foundations and Hands-on with Relational, NoSQL and Cloud DBs (Sept 2025); Introduction to Internet of Things (Nov 2026)" width="100%"/>
 
-### Portfolio  ·  [Visit](https://portfolio-gamma-ashy-58.vercel.app/)  ·  [Repo](https://github.com/mihirlimbachiya02/Portfolio.git)
-
-My personal portfolio site, recently built.
-
-<img src="assets/mihir-divider.svg" alt="" width="100%"/>
-
-## Skills
-
-| Category | Technologies |
-| --- | --- |
-| Languages | Python, JavaScript, C++, HTML, CSS |
-| Frontend | React.js, Vite, Tailwind CSS |
-| Backend | Node.js, Express.js, REST APIs |
-| Databases | MongoDB, MySQL |
-| Tools & deployment | Git, GitHub, Vercel, Render, Cloudinary |
-| Core concepts | OOP, Operating Systems, DBMS, Data Structures and Algorithms |
-
-<img src="assets/mihir-divider.svg" alt="" width="100%"/>
-
-## Certifications
-
-- Computer Networks and Internet Protocol (Apr 2025)
-- Modern Databases: Foundations and Hands-on with Relational, NoSQL and Cloud DBs (Sept 2025)
-- Introduction to Internet of Things (Nov 2026)
-
-<img src="assets/mihir-divider.svg" alt="" width="100%"/>
-
-## GitHub activity
+<img src="assets/h-activity.svg" alt="Activity" width="100%"/>
 
 <div align="center">
 
@@ -70,13 +42,12 @@ My personal portfolio site, recently built.
 
 </div>
 
-<img src="assets/mihir-divider.svg" alt="" width="100%"/>
+<img src="assets/h-connect.svg" alt="Connect" width="100%"/>
 
-## Connect
+<p align="center">
+<a href="https://github.com/mihirlimbachiya02"><img src="assets/btn-github.svg" alt="GitHub @mihirlimbachiya02" width="270"/></a>
+<a href="https://leetcode.com/u/Mihir_limbachiya02/"><img src="assets/btn-leetcode.svg" alt="LeetCode Mihir_limbachiya02" width="270"/></a>
+<a href="https://www.hackerrank.com/profile/mihirdlimbachiya1"><img src="assets/btn-hackerrank.svg" alt="HackerRank mihirdlimbachiya1" width="270"/></a>
+</p>
 
-- GitHub: [@mihirlimbachiya02](https://github.com/mihirlimbachiya02)
-- LeetCode: [Mihir_limbachiya02](https://leetcode.com/u/Mihir_limbachiya02/)
-- HackerRank: [mihirdlimbachiya1](https://www.hackerrank.com/profile/mihirdlimbachiya1)
-- LinkedIn: [add your profile link](https://www.linkedin.com/in/REPLACE-ME/)
-
-<img src="assets/mihir-footer.svg" alt="" width="100%"/>
+<img src="assets/mihir-footer.svg" alt="Build, query, analyze" width="100%"/>
