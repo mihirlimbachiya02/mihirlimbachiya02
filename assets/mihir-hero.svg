@@ -1,66 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Mihir Limbachiya — Database-Driven Web &amp; Full-Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" role="img" aria-labelledby="mh-title mh-desc">
+  <title id="mh-title">Mihir Limbachiya - Full-Stack Developer, Databases, Data Analysis</title>
+  <desc id="mh-desc">Animated burgundy banner with floating particles, shimmering name, cycling role titles and orbiting nodes.</desc>
   <defs>
-    <linearGradient id="mihirBurgundyBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10070C" />
-      <stop offset="52%" stop-color="#190B12" />
-      <stop offset="100%" stop-color="#451126" />
-      <animate attributeName="x1" values="0%;18%;0%" dur="10s" repeatCount="indefinite" />
-      <animate attributeName="y2" values="100%;65%;100%" dur="10s" repeatCount="indefinite" />
+    <linearGradient id="mh-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10070C"/><stop offset="0.55" stop-color="#190B12"/>
+      <stop offset="1" stop-color="#451126"><animate attributeName="stop-color" values="#451126;#5A1631;#451126" dur="8s" repeatCount="indefinite"/></stop>
     </linearGradient>
-
-    <radialGradient id="mihirWineGlow" cx="78%" cy="45%" r="45%">
-      <stop offset="0%" stop-color="#701A3D" stop-opacity="0.65" />
-      <stop offset="60%" stop-color="#451126" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#10070C" stop-opacity="0" />
+    <linearGradient id="mh-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D"/><stop offset="0.5" stop-color="#C77B9B"/><stop offset="1" stop-color="#E5B5C7"/>
+    </linearGradient>
+    <linearGradient id="mh-shimmer" gradientUnits="userSpaceOnUse" x1="-400" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#F8F0F3"/><stop offset="0.45" stop-color="#F8F0F3"/>
+      <stop offset="0.5" stop-color="#C77B9B"/><stop offset="0.55" stop-color="#F8F0F3"/><stop offset="1" stop-color="#F8F0F3"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1000 0;1000 0" keyTimes="0;0.5;1" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="mh-sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E5B5C7" stop-opacity="0"/><stop offset="0.5" stop-color="#E5B5C7" stop-opacity="0.10"/><stop offset="1" stop-color="#E5B5C7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="mh-glow" cx="0.8" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#C77B9B" stop-opacity="0.35"><animate attributeName="stop-opacity" values="0.2;0.45;0.2" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#C77B9B" stop-opacity="0"/>
     </radialGradient>
-
-    <linearGradient id="mihirRoseRule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#701A3D" />
-      <stop offset="50%" stop-color="#C77B9B" />
-      <stop offset="100%" stop-color="#E5B5C7" />
-    </linearGradient>
-
-    <pattern id="mihirTechGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E5B5C7" stroke-opacity="0.06" stroke-width="1" />
+    <pattern id="mh-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#E5B5C7" stroke-opacity="0.07" stroke-width="1"/>
+      <animateTransform attributeName="patternTransform" type="translate" values="0 0;40 40" dur="10s" repeatCount="indefinite"/>
     </pattern>
-
-    <filter id="mihirSoftGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3.5" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+    <filter id="mh-soft" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
   </defs>
 
-  <rect width="1200" height="320" rx="14" fill="url(#mihirBurgundyBg)" />
-  <rect width="1200" height="320" rx="14" fill="url(#mihirWineGlow)" />
-  <rect width="1200" height="320" rx="14" fill="url(#mihirTechGrid)" />
+  <rect width="1200" height="360" fill="url(#mh-bg)"/>
+  <rect width="1200" height="360" fill="url(#mh-grid)"/>
+  <rect width="1200" height="360" fill="url(#mh-glow)"/>
 
-  <rect x="16" y="16" width="1168" height="288" rx="10" fill="none" stroke="#C77B9B" stroke-opacity="0.24" stroke-width="1" />
+  <rect y="0" width="260" height="360" fill="url(#mh-sweep)">
+    <animate attributeName="x" values="-300;1200" dur="7s" repeatCount="indefinite"/>
+  </rect>
 
-  <g transform="translate(970, 160)" fill="none">
-    <circle r="96" stroke="#C77B9B" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="6 6">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite" />
+  <g>
+    <circle cx="703" cy="137" r="3" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="137;108;137" dur="8.9s" begin="4.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="8.9s" begin="4.9s" repeatCount="indefinite"/></circle>
+    <circle cx="232" cy="247" r="1.5" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="247;209;247" dur="10.5s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="10.5s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="928" cy="274" r="1.5" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="274;214;274" dur="6.4s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="6.4s" begin="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="293" cy="174" r="1.5" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="174;124;174" dur="8.5s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="8.5s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="492" cy="83" r="2" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="83;49;83" dur="6.7s" begin="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="6.7s" begin="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="671" cy="152" r="1.5" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="152;115;152" dur="8.5s" begin="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="8.5s" begin="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="168" cy="90" r="2" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="90;31;90" dur="8.0s" begin="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="8.0s" begin="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="683" cy="298" r="3" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="298;258;298" dur="7.2s" begin="4.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="7.2s" begin="4.8s" repeatCount="indefinite"/></circle>
+    <circle cx="539" cy="101" r="2.5" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="101;55;101" dur="8.2s" begin="4.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="8.2s" begin="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="629" cy="97" r="1.5" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="97;62;97" dur="8.1s" begin="4.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="8.1s" begin="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="351" cy="310" r="3" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="310;281;310" dur="5.2s" begin="4.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="5.2s" begin="4.6s" repeatCount="indefinite"/></circle>
+    <circle cx="682" cy="234" r="2.5" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="234;180;234" dur="8.6s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="8.6s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="231" cy="198" r="3" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="198;169;198" dur="9.2s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="9.2s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="674" cy="288" r="2.5" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="288;241;288" dur="9.3s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="9.3s" begin="0.1s" repeatCount="indefinite"/></circle>
+    <circle cx="985" cy="241" r="2" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="241;185;241" dur="8.7s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="8.7s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="628" cy="126" r="2" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="126;70;126" dur="7.4s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="7.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="959" cy="265" r="2.5" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="265;213;265" dur="10.3s" begin="5.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="10.3s" begin="5.2s" repeatCount="indefinite"/></circle>
+    <circle cx="610" cy="272" r="2.5" fill="#E5B5C7" opacity="0"><animate attributeName="cy" values="272;223;272" dur="9.1s" begin="5.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="9.1s" begin="5.7s" repeatCount="indefinite"/></circle>
+    
+  </g>
+
+  <g transform="translate(980 180)" fill="none" stroke="#C77B9B" stroke-opacity="0.4">
+    <circle r="110"/>
+    <circle r="150" stroke-dasharray="3 9">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="60s" repeatCount="indefinite"/>
     </circle>
-    <circle r="62" stroke="#E5B5C7" stroke-opacity="0.32" stroke-width="1" />
-    <path d="M -82 -24 Q 0 -78 82 14" stroke="url(#mihirRoseRule)" stroke-width="2" stroke-linecap="round" stroke-dasharray="220" stroke-dashoffset="0">
-      <animate attributeName="stroke-dashoffset" values="220;0;0" dur="4.5s" repeatCount="indefinite" />
-    </path>
-    <circle cx="62" cy="0" r="4" fill="#E5B5C7" filter="url(#mihirSoftGlow)" />
+    <ellipse rx="150" ry="52" transform="rotate(-25)"/>
+    <ellipse rx="95" ry="30" transform="rotate(35)" stroke-opacity="0.25"/>
+    <g><circle cx="150" cy="0" r="5" fill="#E5B5C7" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/></g>
+    <g><circle cx="-110" cy="0" r="4" fill="#C77B9B" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/></g>
+    <g><circle cx="0" cy="-110" r="3" fill="#F8F0F3" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/></g>
+    <circle r="34" fill="#451126" fill-opacity="0.55" stroke="#C77B9B" stroke-opacity="0.6">
+      <animate attributeName="r" values="32;38;32" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <text text-anchor="middle" y="9" font-family="'Courier New', monospace" font-size="26" font-weight="700" fill="#E5B5C7" stroke="none">&lt;/&gt;
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="3.5s" repeatCount="indefinite"/>
+    </text>
   </g>
 
-  <g transform="translate(64, 108)">
-    <text x="0" y="0" fill="#E5B5C7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="3">
-      DATABASES · WEB DEVELOPMENT · FULL-STACK &amp; AI SYSTEMS
-    </text>
-    <text x="0" y="56" fill="#F8F0F3" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">
-      Mihir Limbachiya
-    </text>
-    <text x="0" y="94" fill="#C77B9B" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500">
-      Database-Focused Web Developer · Full-Stack &amp; AI Builder
-    </text>
+  <path d="M0 305 C 200 245, 330 335, 520 275 S 820 235, 1200 295" fill="none" stroke="url(#mh-line)" stroke-width="2" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400">
+    <animate attributeName="stroke-dashoffset" values="1400;0;0;-1400" keyTimes="0;0.5;0.8;1" dur="8s" repeatCount="indefinite"/>
+  </path>
 
-    <line x1="0" y1="116" x2="450" y2="116" stroke="url(#mihirRoseRule)" stroke-width="2.5" stroke-linecap="round" filter="url(#mihirSoftGlow)" />
+  <g>
+    <animate attributeName="opacity" values="0;1" dur="1.2s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 24;0 0" dur="1.2s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+    <text x="70" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="url(#mh-shimmer)">Mihir Limbachiya</text>
   </g>
+
+  <text x="72" y="196" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" letter-spacing="3" fill="#E5B5C7" opacity="0">FULL-STACK DEVELOPER<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.293;0.333;1" dur="12s" repeatCount="indefinite"/></text>
+  <text x="72" y="196" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" letter-spacing="3" fill="#E5B5C7" opacity="0">DATABASE ENTHUSIAST  ·  SQL + NoSQL<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.332;0.373;0.627;0.667;1" dur="12s" repeatCount="indefinite"/></text>
+  <text x="72" y="196" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" letter-spacing="3" fill="#E5B5C7" opacity="0">DATA ANALYSIS  ·  INSIGHTS FROM DATA<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.667;0.707;1" dur="12s" repeatCount="indefinite"/></text>
+  
+  <text x="72" y="232" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#C77B9B">React  ·  Node.js  ·  MongoDB  ·  MySQL  ·  Python</text>
+  <text x="72" y="232" font-family="'Courier New', monospace" font-size="16" fill="#E5B5C7" opacity="0">
+    <animate attributeName="opacity" values="1;0;1;0" dur="1.2s" repeatCount="indefinite"/></text>
+
+  <rect x="72" y="250" width="260" height="3" rx="1.5" fill="url(#mh-line)" filter="url(#mh-soft)" opacity="0.9"/>
+  <rect x="72" y="250" width="260" height="3" rx="1.5" fill="url(#mh-line)">
+    <animate attributeName="width" values="0;260;260;0" keyTimes="0;0.25;0.8;1" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <circle cy="251.5" r="4" fill="#F8F0F3">
+    <animate attributeName="cx" values="72;332;332;72" keyTimes="0;0.25;0.8;1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.25;0.3;1" dur="8s" repeatCount="indefinite"/>
+  </circle>
 </svg>

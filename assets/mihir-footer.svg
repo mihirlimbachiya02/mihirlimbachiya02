@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="100%" role="img" aria-label="Footer: Build, Query, Analyze">
+  <defs>
+    <linearGradient id="mf-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#10070C"/><stop offset="1" stop-color="#451126"/></linearGradient>
+    <linearGradient id="mf-wave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#701A3D"/><stop offset="0.5" stop-color="#C77B9B"/><stop offset="1" stop-color="#701A3D"/></linearGradient>
+  </defs>
+  <rect width="1200" height="120" fill="url(#mf-bg)"/>
+  <path fill="none" stroke="url(#mf-wave)" stroke-width="2" stroke-opacity="0.8">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 40 C 200 10,400 70,600 40 S 1000 10,1200 40;M0 40 C 200 70,400 10,600 40 S 1000 70,1200 40;M0 40 C 200 10,400 70,600 40 S 1000 10,1200 40"/>
+  </path>
+  <path fill="none" stroke="#E5B5C7" stroke-width="1" stroke-opacity="0.35">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 50 C 250 80,450 20,650 50 S 1000 80,1200 50;M0 50 C 250 20,450 80,650 50 S 1000 20,1200 50;M0 50 C 250 80,450 20,650 50 S 1000 80,1200 50"/>
+  </path>
+  <text x="600" y="92" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="6" fill="#E5B5C7">BUILD  ·  QUERY  ·  ANALYZE
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="4s" repeatCount="indefinite"/></text>
+</svg>

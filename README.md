@@ -1,49 +1,82 @@
-<p align="center">
-  <img src="assets/mihir-hero.svg" alt="Mihir Limbachiya — Database &amp; Web Developer" width="100%" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/mihirlimbachiya02"><code>GitHub</code></a> ·
-  <a href="https://leetcode.com/u/Mihir_limbachiya02/"><code>LeetCode</code></a> ·
-  <a href="https://www.hackerrank.com/profile/mihirdlimbachiya1"><code>HackerRank</code></a>
-</p>
+<img src="assets/mihir-hero.svg" alt="Mihir Limbachiya - Full-Stack Developer, Databases, Data Analysis" width="100%"/>
 
-<p align="center">
-  I build database-backed web applications, full-stack systems, and practical AI-powered tools—focused on clean data modeling, fast interfaces, and reliable APIs.
-</p>
+</div>
 
----
+<img src="assets/mihir-skills.svg" alt="Skills: React, Node.js, Express, MongoDB, MySQL, Python and more" width="100%"/>
 
-### Core Stack — Databases &amp; Web Priority
+## About me
 
-<p align="center">
-  <img src="assets/mihir-stack.svg" alt="Databases and Web Development Stack Cards" width="100%" />
-</p>
+Hi, I'm **Mihir Limbachiya**, a developer who builds full-stack web apps end to end, and I'm growing in **database management** (relational and NoSQL) and **data analysis**.
 
----
+<img src="assets/mihir-divider.svg" alt="" width="100%"/>
 
-### Selected Projects
+## Selected projects
 
-<p align="center">
-  <img src="assets/mihir-projects.svg" alt="Selected Projects: eBook Creator, Musico, Vibe, Serve Robotics" width="100%" />
-</p>
+### [eBook Creator](https://github.com/mihirlimbachiya02/eBookCreator)  ·  [Live demo](https://ebook-creator-six.vercel.app)
 
----
+AI-powered book generation and multi-channel book management suite.
 
-### Certifications
+- Built an AI authoring platform using the Gemini API to generate structured book content, with a custom real-time text editor.
+- Designed an ingestion engine for local uploads, direct URLs and Google Drive imports, merging 3 input paths into one workflow.
+- Developed a PDF.js reading suite with responsive zoom, page navigation and large-document rendering.
+- Managed session and state with React Context and persistent browser storage.
 
-* **Introduction to Internet of Things** — Nov 2026
-* **Modern Databases: Foundations and Hands on with Relational, NoSQL and cloud DBs** — Sept 2025
-* **Computer Networks and Internet Protocol** — Apr 2025
+**Stack:** React, Tailwind CSS, Node.js, Express, MongoDB, Gemini API, PDF.js, Google Drive API, Cloudinary, JWT
 
----
+### Musico  ·  [Repo](https://github.com/mihirlimbachiya02/REPLACE-WITH-MUSICO-REPO)  ·  [Live demo](REPLACE-WITH-MUSICO-DEMO-URL)
 
-### Activity Illustration
+A smart cross-platform music recommendation engine.
 
-<p align="center">
-  <img src="assets/mihir-heatmap.svg" alt="Decorative Burgundy Contribution Grid Illustration" width="100%" />
-</p>
+- Search and in-app playback using YouTube metadata, with ad-free, login-free video.
+- Artist-based recommendations and auto-generated links to Apple Music and YouTube Music.
+- Responsive dark-mode interface with embedded audio previews.
 
-<p align="center">
-  <sub>Decorative burgundy grid illustration (not live GitHub telemetry). View live commits and repositories directly on <a href="https://github.com/mihirlimbachiya02">GitHub</a>.</sub>
-</p>
+**Stack:** Python, Streamlit, YouTube API, REST APIs, CSS
+
+### Portfolio  ·  [Visit](REPLACE-WITH-PORTFOLIO-URL)  ·  [Repo](https://github.com/mihirlimbachiya02/REPLACE-WITH-PORTFOLIO-REPO)
+
+My personal portfolio site, recently built.
+
+<img src="assets/mihir-divider.svg" alt="" width="100%"/>
+
+## Skills
+
+| Category | Technologies |
+| --- | --- |
+| Languages | Python, JavaScript, C++, HTML, CSS |
+| Frontend | React.js, Vite, Tailwind CSS |
+| Backend | Node.js, Express.js, REST APIs |
+| Databases | MongoDB, MySQL |
+| Tools & deployment | Git, GitHub, Vercel, Render, Cloudinary |
+| Core concepts | OOP, Operating Systems, DBMS, Data Structures and Algorithms |
+
+<img src="assets/mihir-divider.svg" alt="" width="100%"/>
+
+## Certifications
+
+- Computer Networks and Internet Protocol (Apr 2025)
+- Modern Databases: Foundations and Hands-on with Relational, NoSQL and Cloud DBs (Sept 2025)
+- Introduction to Internet of Things (Nov 2026)
+
+<img src="assets/mihir-divider.svg" alt="" width="100%"/>
+
+## GitHub activity
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/701A3D/mihirlimbachiya02" alt="Mihir's GitHub contribution graph" width="100%"/>
+
+</div>
+
+<img src="assets/mihir-divider.svg" alt="" width="100%"/>
+
+## Connect
+
+- GitHub: [@mihirlimbachiya02](https://github.com/mihirlimbachiya02)
+- LeetCode: [Mihir_limbachiya02](https://leetcode.com/u/Mihir_limbachiya02/)
+- HackerRank: [mihirdlimbachiya1](https://www.hackerrank.com/profile/mihirdlimbachiya1)
+- LinkedIn: [add your profile link](https://www.linkedin.com/in/REPLACE-ME/)
+
+<img src="assets/mihir-footer.svg" alt="" width="100%"/>

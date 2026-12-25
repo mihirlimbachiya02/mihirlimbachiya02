@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="100%" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="dv-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#701A3D" stop-opacity="0"/><stop offset="0.5" stop-color="#C77B9B"/><stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dv-blur"><feGaussianBlur stdDeviation="2.5"/></filter>
+  </defs>
+  <rect x="100" y="11" width="1000" height="2" fill="url(#dv-line)"/>
+  <circle cy="12" r="5" fill="#E5B5C7" filter="url(#dv-blur)"><animate attributeName="cx" values="100;1100;100" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cy="12" r="2.5" fill="#F8F0F3"><animate attributeName="cx" values="100;1100;100" dur="7s" repeatCount="indefinite"/></circle>
+  <rect x="592" y="4" width="16" height="16" fill="none" stroke="#C77B9B" transform="rotate(45 600 12)">
+    <animateTransform attributeName="transform" type="rotate" values="45 600 12;405 600 12" dur="12s" repeatCount="indefinite"/></rect>
+</svg>
