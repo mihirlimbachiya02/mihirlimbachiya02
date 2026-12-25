@@ -39,7 +39,7 @@
 <img src="assets/h-connect.svg" alt="Connect" width="100%"/>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/mihir-limbachiya-716ba2220/"><img src="assets/btn-github.svg" alt="LinkedIn Mihir Limbachiya" width="270"/></a>
+<a href="https://www.linkedin.com/in/mihir-limbachiya-716ba2220/"><img src="assets/btn-linkedin.svg" alt="LinkedIn Mihir Limbachiya" width="270"/></a>
 
 
 
