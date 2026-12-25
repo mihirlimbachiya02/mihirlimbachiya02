@@ -25,7 +25,7 @@ AI-powered book generation and multi-channel book management suite.
 
 **Stack:** React, Tailwind CSS, Node.js, Express, MongoDB, Gemini API, PDF.js, Google Drive API, Cloudinary, JWT
 
-### Musico  ·  [Repo](https://github.com/mihirlimbachiya02/REPLACE-WITH-MUSICO-REPO)  ·  [Live demo](REPLACE-WITH-MUSICO-DEMO-URL)
+### Musico  ·  [Repo](https://github.com/mihirlimbachiya02/musico-recommendation-engine.git)  ·  [Live demo](https://musico-h2bm.onrender.com/)
 
 A smart cross-platform music recommendation engine.
 
@@ -35,7 +35,7 @@ A smart cross-platform music recommendation engine.
 
 **Stack:** Python, Streamlit, YouTube API, REST APIs, CSS
 
-### Portfolio  ·  [Visit](REPLACE-WITH-PORTFOLIO-URL)  ·  [Repo](https://github.com/mihirlimbachiya02/REPLACE-WITH-PORTFOLIO-REPO)
+### Portfolio  ·  [Visit](https://portfolio-gamma-ashy-58.vercel.app/)  ·  [Repo](https://github.com/mihirlimbachiya02/Portfolio.git)
 
 My personal portfolio site, recently built.
 
